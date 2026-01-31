@@ -26,7 +26,8 @@
 
 ## 📸 Preview
 
-![Movie Mingle Preview](./Screenshot.png) 
+<img width="1920" height="913" alt="image" src="https://github.com/user-attachments/assets/dfb205dd-3e3c-4935-a08b-ddcbb2658cd9" />
+
 
 ---
 
